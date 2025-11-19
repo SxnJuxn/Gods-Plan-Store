@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: black;
+    background-image: url("img/image.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    background-attachment: fixed;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+/* Barra superior */
+.navbar {
+    background-color: #20201f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+    font-family: Arial, sans-serif;
+}
+
+/* Logo */
+.logo a {
+    text-decoration: none;
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Menú */
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center; /* para centrar ícono y texto verticalmente */
+}
+
+.menu ul li a:hover {
+    color: #FF8C00;
+}
+
+/* Íconos del menú */
+.menu-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+
+/* Botón menú móvil */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Galería */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    justify-items: center;
+    padding: 20px;
+}
+
+.product {
+    position: relative;
+    width: 100%;
+    max-width: 125px;
+    cursor: pointer;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 10px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    text-decoration: none;
+    color: inherit;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+/* MEDIA QUERIES PARA MÓVIL */
+@media screen and (max-width: 768px) {
+    .menu ul {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+    }
+
+    .menu ul.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* Logo con imagen al lado del texto */
+.logo {
+    display: flex;
+    align-items: center; /* centra verticalmente la imagen y el texto */
+    gap: 10px; /* espacio entre logo y texto */
+}
+
+.logo-img {
+    width: 40px;  /* ajusta el tamaño según necesites */
+    height: auto;
+    border-radius: 5px; /* opcional, si quieres bordes redondeados */
+}

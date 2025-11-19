@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Especial - Gods Plan Store</title>
+    <link rel="stylesheet" href="../styless.css">
+</head>
+<body>
+
+    <!-- Barra superior simplificada -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="../index.html">Gods Plan Store</a>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html"><img src="../img/image.png" class="menu-icon">Inicio</a></li>
+                <li><a href="../gorras.html"><img src="../img/IMG_2.JPG" class="menu-icon">Gorras</a></li>
+                <li><a href="../camisas.html"><img src="../img/IMG_3.JPG" class="menu-icon">Camisas</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">&#9776;</div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+    <section class="main-gallery">
+        <!-- Tarjeta grande centrada -->
+        <div class="container">
+            <div class="card card-large">
+                <div class="card-img">
+                    <img src="../img/GRA2.jpg" alt="Producto Principal" class="card-image">
+                </div>
+                <div class="card-title">Producto Destacado</div>
+                <div class="card-subtitle">Descripción del producto destacado. Lorem ipsum dolor sit amet.</div>
+                <hr class="card-divider">
+                <div class="card-footer">
+                    <div class="card-price"><span>$</span>123.45</div>
+                    <button class="card-btn">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secondary-gallery">
+        <h2 style="text-align:center; margin-top: 40px;">Si le interesa ver más</h2>
+        <div class="gallery">
+            <a href="SHIRT3.html" class="product">
+                <img src="../img/IMG_3.JPG" alt="Producto 1">
+                <p>Producto 1</p>
+            </a>
+            <a href="SHIRT4.html" class="product">
+                <img src="../img/IMG_.JPG" alt="Producto 2">
+                <p>Producto 2</p>
+            </a>
+            <a href="GRA3.html" class="product">
+                <img src="../img/GRA3.jpg" alt="Producto 3">
+                <p>Producto 3</p>
+            </a>
+            <a href="GRA4.html" class="product">
+                <img src="../img/GRA4.jpg" alt="Producto 4">
+                <p>Producto 4</p>
+            </a>
+        </div>
+        <div class="button-container"">
+                <button onclick="window.location.href='../index.html'" 
+                        style="padding: 10px 20px; font-size: 16px; background-color:#212120; border:none; border-radius:5px; cursor:pointer;">
+                    Volver
+                </button>
+            </div>
+    </section>
+</main>
+
+
+    <script src="../script.js"></script>
+</body>
+</html>
